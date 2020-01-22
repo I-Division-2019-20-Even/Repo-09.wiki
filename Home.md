@@ -17,4 +17,31 @@ innovators have been building ball launchers to make it more efficient in an att
 This a ping pong ball launcher with a 3D printer and the base with a CNC or laser-cutting machine. The balls are propelled by two counter-rotating wheels, and the angle of launch is controlled via servos.
 ![ping pong ball launcher](https://cdn.instructables.com/FZD/LJON/H6MF42AQ/FZDLJONH6MF42AQ.LARGE.jpg?auto=webp&width=1024&height=1024&fit=bounds)
 
+## 1.2 what are the existing solutions to the problem?
+these are the existing solutions to the problem
+![ball launcher image](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwj_1_qO_5bnAhVzzzgGHelrAFIQjRx6BAgBEAQ&url=https%3A%2F%2Fforum.arduino.cc%2Findex.php%3Ftopic%3D373715.0&psig=AOvVaw0JPnCZXlFgcYfwyjvZslwK&ust=1579761829900659)
+     Design
 
+The whole robot was controlled by a PIC32 microcontroller, the code was in C and was compiled on the PIC using a PICkit 3, and it was developed in MPLab X. The features and peripherals that we used to complete the task include interrupts, change notifications, clocking, control of brushed DC, stepper, and servo motors, and sensing with push buttons, IR sensors, and encoders.
+
+Base
+We laser cut a base from acrylic and attached two omnidirectional wheels and a caster to it. The wheels were actuated by stepper motors which were controlled from the PIC through Pololu motor drivers. The base was designed with a 90 degree angle in the front so that if the robot ran into a wall the omnidirectional wheels would allow it to slide into the corner to line up with the goals.
+
+Sensing
+Two push buttons on the front edges of the base sensed with the robot was driving into the wall or corner, and these buttons triggered change notification interrupts in the PIC. The goals and the ping pong ball dispenser in the arena were designated by emitting IR light at specified frequencies. I helped my team develop a sensor with and IR photodiode and a filter to distinguish between the goal and dispenser lights.
+
+Actuating
+The dispenser was triggered by breaking a vertical laser beam. We placed a stick on the spindle of a servo motor and rotated the motor back and forth six times to fill the hopper with balls. The servo motor was controlled by sending the appropriate duty cycle of a square wave signal using the pulse width modulation feature of the PIC. The ping pong ball shooter was a small DC motor that turned on to shoot the balls when the robot was in place.
+
+Electronics
+As we introduced new subsystems into the project, our prototyping breadboards became increasingly complex, messy, and buggy. I took it upon myself to convert individual electrical subsystems to printed circuit boards once they were tested and ready for the change. I made all the designs in the PCB design freeware Eagle and printed all the boards on one-sided copper film boards from a mill.
+
+
+## 3.Have u gone through any diy projects?
+The reffered websites are as follows.
+1.[instructables.com](https://www.instructables.com/id/Arduino-controlled-Ping-Pong-Balls-Launcher/)
+2.[mechatronics](https://drewbwarren.github.io/drewbwarren.github.io/projects/2015/12/09/ping-pong-shooter/)
+3.[engineer garage](https://www.engineersgarage.com/electronics/)
+4.[ping pong ball using ardino](https://youtu.be/RFDM0WiaJtw)
+5.[ping pong ](https://youtu.be/GhKSC-06HOg)
+6.https://youtu.be/_nD-xgk0bto
