@@ -13,5 +13,7 @@ innovators have been building ball launchers to make it more efficient in an att
    
 [ping pong launcher](https://youtu.be/aiz_cN2QWQ8)
 
+
 This a ping pong ball launcher with a 3D printer and the base with a CNC or laser-cutting machine. The balls are propelled by two counter-rotating wheels, and the angle of launch is controlled via servos.
 ![ping pong ball launcher](https://cdn.instructables.com/FZD/LJON/H6MF42AQ/FZDLJONH6MF42AQ.LARGE.jpg?auto=webp&width=1024&height=1024&fit=bounds)
+
