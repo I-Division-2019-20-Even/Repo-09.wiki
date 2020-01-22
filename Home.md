@@ -45,3 +45,4 @@ The reffered websites are as follows.
 4.[ping pong ball using ardino](https://youtu.be/RFDM0WiaJtw)
 5.[ping pong ](https://youtu.be/GhKSC-06HOg)
 6.https://youtu.be/_nD-xgk0bto
+7.[ping pong ball launcher](https://learn.adafruit.com/ping-pong-ball-launcher-with-cpx)
