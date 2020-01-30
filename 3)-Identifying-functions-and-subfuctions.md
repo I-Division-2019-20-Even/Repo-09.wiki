@@ -9,3 +9,9 @@
 |           |Inclination|receive commands from the user|
 |     | angle of launch |Notify user|One ball at a time|   |
 |     | launching one ball at a time|  |  |
+
+# Morphological chart
+|Functions|means 1|means 2|means 3|means 4|
+|---------|-------|-------|------|-----|
+|Sense the ball|infrared sensor ![ir sensor](https://5.imimg.com/data5/PH/XF/MY-45321773/ir-sensor-module-for-arduino-2f-rasberry-pi-500x500.jpg)|proximity sensor ![ps](https://www.ato.com/content/images/thumbs/0000922_proximity-sensor-inductive-m18-3-wire-120v_550.jpeg) |ultrasonic sensor ![us](https://5.imimg.com/data5/BS/PN/MY-66278010/hc-sr04-ultrasonic-sensor-module-500x500.jpg)|photoelectric  sensor  ![photoelectric sensor](https://img1.exportersindia.com/product_images/bc-full/2019/7/5102663/photoelectric-sensor-1562131130-4981339.jpeg)|
+|speed of the ball|cnc motor ![cnc](https://imgaz1.staticbg.com/thumb/large/oaupload/banggood/images/1C/44/9c1cff45-4732-4691-bc52-8ce0fa8a57a1.jpeg) |stepper motor ![stepper](https://5.imimg.com/data5/VP/FI/MY-19359249/stepper-motor-500x500.jpg)|servo   ![servo](https://www.jsumo.com/futaba-s3003-servo-motor-1961-73-B.jpg)|gear motor ![gear](https://imgaz1.staticbg.com/thumb/large/oaupload/banggood/images/0F/9F/5f2cb899-bf5e-4185-8148-94468a25af36.jpg)|
