@@ -21,7 +21,7 @@
 |Store balls|Speed of the ball|Indicate whether balls are empty|  |
 |           |Time gap between successive launching of the ball |Process completion| |
 |           |Inclination|receive commands from the user|
-|     | angle of launch |Notify user|One ball at a time|   |
+|     | angle of launch |Notify user|   |
 |     | launching one ball at a time|  |  |
 ### 2.3Functional Clustering
 Sub Systems Identified
