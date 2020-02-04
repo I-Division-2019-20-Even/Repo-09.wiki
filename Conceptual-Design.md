@@ -4,6 +4,7 @@
 ## Design 2
 ![2](https://user-images.githubusercontent.com/60061204/73772918-1a070680-47a7-11ea-9848-b1d93a519bf2.jpg)
 ## Design 3
+![3](https://user-images.githubusercontent.com/60061204/73772941-28edb900-47a7-11ea-82ea-2505cadf10f5.jpg)
 ## Design 4
 # Objectives
 
