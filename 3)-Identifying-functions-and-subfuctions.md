@@ -14,15 +14,8 @@
 |10.|Portability|
 |11.|Indicate machine ON and OFF| 
 ###  2.2 Function Tree 
-|Ball storing and handling|Ball launching|Interface|Casing|
-|-------------------------|--------------|---------|------|
-|Sense the ball|Take ball|Machine On or off|  |
-|Release the ball one at a time|launch the ball|Initiate launching|  |
-|Store balls|Speed of the ball|Indicate whether balls are empty|  |
-|           |Time gap between successive launching of the ball |Process completion| |
-|           |Inclination|receive commands from the user|
-|     | angle of launch |Notify user|   |
-|     | launching one ball at a time|  |  |
+![ftree](function tree.docx)
+  
 ### 2.3Functional Clustering
 Sub Systems Identified
 
