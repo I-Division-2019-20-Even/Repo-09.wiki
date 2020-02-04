@@ -19,13 +19,7 @@
 ### 2.3Functional Clustering
 Sub Systems Identified
 
-1.Ball Storing and Handling Unit
-
-2.Ball Launching Unit
-
-3.Interface Unit
-
-4.Casing 
+![](https://user-images.githubusercontent.com/60061204/73774450-01e4b680-47aa-11ea-9ea0-33c77e940378.jpg)
 
 ### 2.4 Morphological chart
 |Functions|means 1|means 2|means 3|means 4|
