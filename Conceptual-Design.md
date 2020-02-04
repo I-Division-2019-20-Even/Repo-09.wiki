@@ -27,16 +27,16 @@
 |User frindly|7|
 |Portability|5|
 |Use of standard parts|4|
-|Automatic|
+|Automatic|4|
 |Cost|3|
 # PUGH Chart
-|Objectives|Weightage|Design Idea 1|Design Idea 2| Design Idea 3| Design Idea 4|
+|Objectives|Weightage|Design 1|Design 2| Design 3| Design 4|
 |-----------|------------|--------------|---------------|---------------|----------------|
 | Safety|9|
 |User friendly|7|
 |Portability|5|
 |Use of standard parts|4|
-|Automatic|
+|Automatic|4|
 |Cost|3|
 
 The best concept selected is
@@ -53,17 +53,17 @@ The best concept selected is
 |  |User friendly|
 |  |Portability|
 |  |Use of standard parts|
-|  ||Automatic|
+|  |Automatic|
 |  |Cost|
 |3|Safety|
 |  |User friendly|
 |  |Portability|
 |  |Use of standard parts|
-|  ||Automatic|
+|  |Automatic|
 |  |Cost|
 |4|Safety|
 |  |User friendly|
 |  |Portability|
 |  |Use of standard parts|
-|  ||Automatic|
+|  |Automatic|
 |  |Cost|
