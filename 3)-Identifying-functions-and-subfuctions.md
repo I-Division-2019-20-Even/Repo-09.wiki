@@ -14,7 +14,7 @@
 |10.|Portability|
 |11.|Indicate machine ON and OFF| 
 ###  2.2 Function Tree 
-  
+ 
 ### 2.3Functional Clustering
 Sub Systems Identified
 
