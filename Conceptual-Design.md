@@ -12,21 +12,22 @@ Below are the identified and prioritised objectives
 ##  Assign weightage for the stated objectives
 |Objectives|Weightage|
 |-----------|------------|
-|Safety|
-|Ease of use|
-|Portability|
-|Use of standard parts|
-|Cost|
+|Safety|9|
+|Ease of use|7|
+|Portability|5|
+|Use of standard parts|4|
+|Cost|3|
 # PUGH Chart
 |Objectives|Weightage|Design Idea 1|Design Idea 2| Design Idea 3| Design Idea 4|
 |-----------|------------|--------------|---------------|---------------|----------------|
-| Safety|
-|Ease of use|
-|Portability|
-|Use of standard parts|
-|Cost|
+| Safety|9|
+|Ease of use|7|
+|Portability|5|
+|Use of standard parts|4|
+|Cost|3|
 
 The best concept selected is
+
 ## Justifications
 |Design Idea No|Objective|Score given|Justification|
 |-----------------|----------|------------|-------------|
