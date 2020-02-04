@@ -14,6 +14,7 @@
 |10.|Portability|
 |11.|Indicate machine ON and OFF| 
 ###  2.2 Function Tree 
+![](https://user-images.githubusercontent.com/60069643/73772120-9ac50300-47a5-11ea-92d2-156a9cd9ae9c.jpg)
  
 ### 2.3Functional Clustering
 Sub Systems Identified
