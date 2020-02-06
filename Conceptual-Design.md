@@ -36,22 +36,24 @@
 |Total| |-6|-23|0|-1|
 
 
-## Justifications
+### 2.6.3 Justifications
 |Design No|Objective|Score given|Justification|
 |-----------|----------|------------|-------------|
-|1.|Automatic|
-|   |Portability|
-|   |User friendly|
-|    |Cost efficient|
-| 2.|Automatic|
-|    |Portability|
-|    |User friendly|
-|   |Cost efficient|
-|3.|Automatic|
-|   |Portability|
-|   |User friendly|
-|   |Cost efficient|
-|4.|Automatic|
-|   |Portability|
-|   |User friendly|
-|   |Cost efficient|
+|1.|Automatic|0|It is automatic|
+|   |Portability|0|It is portable|
+|   |User friendly|+|It launches balls efficiently|
+|   |Cost efficient|--|It's very costly|
+| 2.|Automatic|-|It may have some user input|
+|    |Portability|-|It's 
+|    |User friendly|0|
+|   |Cost efficient|-|It is very costly|
+|3.|Automatic|Datum|It is automatic|
+|   |Portability|Datum|It is portable|
+|   |User friendly|Datum|It is user friendly|
+|   |Cost efficient|Datum|It is cost efficient|
+|4.|Automatic|-|
+|   |Portability|+|
+|   |User friendly|0|
+|   |Cost efficient|0|
+### 2.6.4 Selected Design
+![3](https://user-images.githubusercontent.com/60061204/73772941-28edb900-47a7-11ea-82ea-2505cadf10f5.jpg)
