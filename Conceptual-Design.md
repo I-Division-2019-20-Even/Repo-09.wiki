@@ -27,13 +27,13 @@
 ###  2.6.2 PUGH Chart
 |Objectives|Weightage|Design 1|Design 2| Design 3| Design 4|
 |-----------|------------|---------|----------|----------|----------|
-|Automatic|8|0|-|Datum|-|
-|Portability|7|0|-|Datum|+|
-|User friendly|6|+|0|Datum|0|
+|Automatic|8|0|-|Datum|0|
+|Portability|7|0|-|Datum|0|
+|User friendly|6|+|0|Datum|-|
 |Cost efficient|6|--|-|Datum|0|
-|+Score| |6|0|0|7|
-|-Score| |12|23|0|8|
-|Total| |-6|-23|0|-1|
+|+Score| |6|0|0|0|
+|-Score| |12|23|6||
+|Total| |-6|-23|0|-6|
 
 
 ### 2.6.3 Justifications
@@ -44,16 +44,16 @@
 |   |User friendly|+|It launches balls efficiently|
 |   |Cost efficient|--|It's very costly|
 | 2.|Automatic|-|It may have some user input|
-|    |Portability|-|It's 
-|    |User friendly|0|
-|   |Cost efficient|-|It is very costly|
+|    |Portability|-|It is portable but is heavy compared to other designs|
+|    |User friendly|0|It is user friendly|
+|   |Cost efficient|-|It is costly|
 |3.|Automatic|Datum|It is automatic|
 |   |Portability|Datum|It is portable|
 |   |User friendly|Datum|It is user friendly|
 |   |Cost efficient|Datum|It is cost efficient|
-|4.|Automatic|-|
-|   |Portability|+|
-|   |User friendly|0|
-|   |Cost efficient|0|
+|4.|Automatic|0|It is automatic|
+|   |Portability|0|It light weighted|
+|   |User friendly|-|May not launch ball efficiently sometimes|
+|   |Cost efficient|0|It is cost efficient|
 ### 2.6.4 Selected Design
 ![3](https://user-images.githubusercontent.com/60061204/73772941-28edb900-47a7-11ea-82ea-2505cadf10f5.jpg)
