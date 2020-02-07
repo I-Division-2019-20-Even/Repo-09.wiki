@@ -27,10 +27,10 @@
 |-----------|------------|---------|----------|----------|----------|
 |Automatic|8|0|-|Datum|0|
 |Portability|7|0|-|Datum|0|
-|User friendly|6|+|0|Datum|-|
+|User friendly|6|+|-|Datum|-|
 |Cost efficient|6|--|-|Datum|0|
 |+Score| |6|0|0|0|
-|-Score| |12|23|6||
+|-Score| |12|23|0|6|
 |Total| |-6|-23|0|-6|
 
 
@@ -40,18 +40,18 @@
 |1.|Automatic|0|It is automatic|
 |   |Portability|0|It is portable|
 |   |User friendly|+|It launches balls efficiently|
-|   |Cost efficient|--|It's very costly|
-| 2.|Automatic|-|It may have some user input|
-|    |Portability|-|It is portable but is heavy compared to other designs|
+|   |Cost efficient|--|Components used for its construction are very costly|
+| 2.|Automatic|-|It is not automatic.It requires user input|
+|    |Portability|-|It is not easily portable as the components are heavy |
 |    |User friendly|0|It is user friendly|
-|   |Cost efficient|-|It is costly|
-|3.|Automatic|Datum|It is automatic|
-|   |Portability|Datum|It is portable|
-|   |User friendly|Datum|It is user friendly|
-|   |Cost efficient|Datum|It is cost efficient|
+|   |Cost efficient|-|As most of the components are metallic hence they are not cost efficient.|
+|3.|Automatic|Datum|It is automatic |
+|   |Portability|Datum|It is portable as separate units.|
+|   |User friendly|Datum|It is user friendly.It has protective casing and indicates process completion.|
+|   |Cost efficient|Datum|It is cost efficient as the parts used are less costly.|
 |4.|Automatic|0|It is automatic|
-|   |Portability|0|It light weighted|
-|   |User friendly|-|May not launch ball efficiently sometimes|
+|   |Portability|0|It  is portable as the components are light.|
+|   |User friendly|-|It does not have protective casing|
 |   |Cost efficient|0|It is cost efficient|
 ### 2.6.4 Selected Design
 ![3](https://user-images.githubusercontent.com/60061204/73772941-28edb900-47a7-11ea-82ea-2505cadf10f5.jpg)
