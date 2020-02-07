@@ -54,4 +54,5 @@
 |   |User friendly|-|It does not have protective casing|
 |   |Cost efficient|0|It is cost efficient|
 ### 2.6.4 Selected Design
+Design 3
 ![3](https://user-images.githubusercontent.com/60061204/73772941-28edb900-47a7-11ea-82ea-2505cadf10f5.jpg)
