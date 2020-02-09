@@ -48,4 +48,5 @@
 |   |Cost efficient|0|It is cost efficient|
 ### 2.6.4 Selected Design
 Design 3
+![](https://user-images.githubusercontent.com/60061204/74105144-3f1dbf80-4b81-11ea-91c8-ae7c497ff5a7.jpg)
 
