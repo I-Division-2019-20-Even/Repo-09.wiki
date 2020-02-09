@@ -6,7 +6,7 @@
 ###  Design 3
 ![](https://user-images.githubusercontent.com/60061204/74105144-3f1dbf80-4b81-11ea-91c8-ae7c497ff5a7.jpg)
 ### Design 4
-
+![](https://user-images.githubusercontent.com/60061204/74105152-4b098180-4b81-11ea-9a3b-7caa4e16fc19.jpg)
 ## 2.6 Concept Selection
 ### 2.6.1 Weightage to objective
 |SI.No|Objectives|Weightages|
