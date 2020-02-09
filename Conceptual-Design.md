@@ -1,5 +1,6 @@
 ## 2.5 Concept generation
 ### Design 1
+![](https://user-images.githubusercontent.com/60061204/74105090-d33b5700-4b80-11ea-99fc-b1fcb1380b2d.jpg)
 ###  Design 2
 
 ###  Design 3
