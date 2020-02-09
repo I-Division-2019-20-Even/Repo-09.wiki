@@ -4,7 +4,7 @@
 ###  Design 2
 ![](https://user-images.githubusercontent.com/60061204/74105149-4644cd80-4b81-11ea-998e-633fabff41df.jpg)
 ###  Design 3
-
+![](https://user-images.githubusercontent.com/60061204/74105144-3f1dbf80-4b81-11ea-91c8-ae7c497ff5a7.jpg)
 ### Design 4
 
 ## 2.6 Concept Selection
