@@ -18,13 +18,13 @@
 ###  2.6.2 PUGH Chart
 |Objectives|Weightage|Design 1|Design 2| Design 3| Design 4|
 |-----------|------------|---------|----------|----------|----------|
-|Automatic|8|0|-|Datum|0|
-|Portability|7|0|-|Datum|0|
-|User friendly|6|+|-|Datum|-|
+|Automatic|8|-|-|Datum|0|
+|Portability|7|-|-|Datum|0|
+|User friendly|6|0|0|Datum|-|
 |Cost efficient|6|--|-|Datum|0|
-|+Score| |6|0|0|0|
-|-Score| |12|23|0|6|
-|Total| |-6|-23|0|-6|
+|+Score| ||0|0|0|
+|-Score| |27|21|0|6|
+|Total| |-27|-21|0|-6|
 
 
 ### 2.6.3 Justifications
