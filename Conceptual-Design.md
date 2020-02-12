@@ -30,21 +30,21 @@
 ### 2.6.3 Justifications
 |Design No|Objective|Score given|Justification|
 |-----------|----------|------------|-------------|
-|1.|Automatic|0|It is automatic|
-|   |Portability|0|It is portable|
-|   |User friendly|+|It launches balls efficiently|
+|1.|Automatic|-||
+|   |Portability|-||
+|   |User friendly|0|It launches balls efficiently|
 |   |Cost efficient|--|Components used for its construction are very costly|
-| 2.|Automatic|-|It is not automatic.It requires user input|
+| 2.|Automatic|-||
 |    |Portability|-|It is not easily portable as the components are heavy |
 |    |User friendly|0|It is user friendly|
-|   |Cost efficient|-|As most of the components are metallic hence they are not cost efficient.|
+|   |Cost efficient|-||
 |3.|Automatic|Datum|It is automatic |
 |   |Portability|Datum|It is portable as separate units.|
 |   |User friendly|Datum|It is user friendly.It has protective casing and indicates process completion.|
 |   |Cost efficient|Datum|It is cost efficient as the parts used are less costly.|
 |4.|Automatic|0|It is automatic|
 |   |Portability|0|It  is portable as the components are light.|
-|   |User friendly|-|It does not have protective casing|
+|   |User friendly|-||
 |   |Cost efficient|0|It is cost efficient|
 ### 2.6.4 Selected Design
 Design 3
