@@ -30,21 +30,21 @@
 ### 2.6.3 Justifications
 |Design No|Objective|Score given|Justification|
 |-----------|----------|------------|-------------|
-|1.|Automatic|-||
-|   |Portability|-||It is not automatic since it does not take the ball on its own.|
-|   |User friendly|0|It launches balls efficiently|it is difficult to move around as it has lot of delicate arrangements there is possibility of wear and tear|
-|   |Cost efficient|--|Components used for its construction are very costly|Not cost efficient as it involves parts that are not easily available as they as coustamized|
-| 2.|Automatic|-||it is not automatic since no integrated electronic systems are involved.|
+|1.|Automatic|-|It is not automatic since it does not take the ball on its own|
+|   |Portability|-|it is difficult to move around as it has lot of delicate arrangements there is possibility of wear and tear|
+|   |User friendly|0|not user friendly since material used it dangerous for children|
+|   |Cost efficient|--|Components used for its construction are very costly|
+| 2.|Automatic|-|it is not automatic since no integrated electronic systems are involved|
 |    |Portability|-|It is not easily portable as the components are heavy |
 |    |User friendly|0|It is user friendly|
-|   |Cost efficient|-||Not cost friendly as lot of wood work is involved.|
+|   |Cost efficient|-|Not cost friendly as lot of wood work is involved|
 |3.|Automatic|Datum|It is automatic |there is an involvement of electronic components|
 |   |Portability|Datum|It is portable as separate units.|
-|   |User friendly|Datum|It is user friendly.It has protective casing and indicates process completion.|
-|   |Cost efficient|Datum|It is cost efficient as the parts used are less costly.|
-|4.|Automatic|0|It is automatic|involves electronic components|
-|   |Portability|0|It  is portable as the components are light.|
-|   |User friendly|-||It is userfriendly|
+|   |User friendly|Datum|It is user friendly|
+|   |Cost efficient|Datum|It is cost efficient as the parts used are less costly|
+|4.|Automatic|0|It is automatic as it involves electronic components|
+|   |Portability|0|It  is portable as the components are light|
+|   |User friendly|-|It is user friendly|
 |   |Cost efficient|0|It is cost efficient|
 ### 2.6.4 Selected Design
 Design 3
