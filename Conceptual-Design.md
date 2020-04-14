@@ -36,12 +36,12 @@
 |   |Cost efficient|--|Components used for its construction are very costly|
 | 2.|Automatic|-|it is not automatic since no integrated electronic systems are involved|
 |    |Portability|-|It is not easily portable as the components are heavy |
-|    |User friendly|0|It is user friendly|
+|    |User friendly|0|It is not user friendly since lots of sharp mechanical parts are involved|
 |   |Cost efficient|-|Not cost friendly as lot of wood work is involved|
 |3.|Automatic|Datum|It is automatic |there is an involvement of electronic components|
 |   |Portability|Datum|It is portable as separate units.|
-|   |User friendly|Datum|It is user friendly|
-|   |Cost efficient|Datum|It is cost efficient as the parts used are less costly|
+|   |User friendly|Datum|It is user friendly since it has protective casing |
+|   |Cost efficient|Datum|It is cost efficient as the parts used are less costly and easily available in market|
 |4.|Automatic|0|It is automatic as it involves electronic components|
 |   |Portability|0|It  is portable as the components are light|
 |   |User friendly|-|It is user friendly|
