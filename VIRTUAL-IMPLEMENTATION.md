@@ -10,7 +10,7 @@
 ![](https://user-images.githubusercontent.com/60061204/75785576-fc1ec880-5d89-11ea-99d3-359e64287d03.jpg)
 # Electronic Circuit Diagram
 ## Subsystem 1
-
+![](https://user-images.githubusercontent.com/60061204/79307885-3fd22980-7f15-11ea-8201-65f969b0d9c1.png)
 ![](https://user-images.githubusercontent.com/60061204/75841147-ff9a6a00-5df2-11ea-8357-cb88c1c14df0.jpg)
 # Bill of Materials
 ![](https://user-images.githubusercontent.com/60061204/75785488-d09bde00-5d89-11ea-8699-cf5bf0adf14e.jpg)
